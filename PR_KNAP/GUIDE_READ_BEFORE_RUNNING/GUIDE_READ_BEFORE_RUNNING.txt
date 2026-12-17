@@ -1,0 +1,141 @@
+========================================================================
+
+  1.GUIDE: WHAT PATH TO GIVE WHEN RUNNING THE 3 KNAPSACK C++ PROGRAMS
+
+========================================================================
+before you run anything codes will not work 100% cuz GitHub limit files
+upload above 25mb there are work arounds tho hard or is paid so there 
+will be missing files folder that contains the thing that is missing
+link in google drive so you can install them and put them back so it 
+work and one of them is a result for fractional full result you can 
+just put it inside Result_V2 in it's folder and in Result but it will
+be crushed if you run the code of fractional again in Result but will
+stay safe inside Result_V2 for reference each place that is missing 
+smth will also have a txt file with link what should be there you 
+download and put it inside there and there is a global txt file with
+link to complete folder to download everything at once tho you should 
+put them all where they belong just to indicate it is missing stuff 
+(stuff missing are items for any n>1000 and result frac only)
+
+
+AND
+
+zip file download how-ever got no missing files
+
+
+When you run any of the 3 programs:
+
+  1. knapsack_frac.cpp
+
+  2. dp_knapsack.cpp
+
+  3. knapsack_exhaustive-5-fixed (1).cpp
+
+
+
+The program asks you for a folder path:
+
+  > Chemin du dossier contenant instances*.csv et items*.csv :
+
+  OR
+
+  > Chemin du dossier racine contenant les datasets :
+------------------------------------------------------------------------
+
+               2. VISUAL ILLUSTRATION OF YOUR FOLDERS
+
+------------------------------------------------------------------------
+
+
+
+CASE A: All CSV files are inside ONE folder
+
+-------------------------------------------
+
+Suppose your computer has this structure:
+
+
+
+C:\Users\You\Desktop\knapsack_data\
+
+    ├── instances_n10.csv
+
+    ├── items_n10.csv
+
+    ├── instances_n50.csv
+
+    └── items_n50.csv
+
+
+
+=> What path do you give?
+
+   C:\Users\You\Desktop\knapsack_data
+
+
+
+
+
+CASE B: CSV files are organized in SUBFOLDERS (Recommended!)
+
+------------------------------------------------------------
+
+Suppose your computer has this structure:
+
+
+
+C:\Users\You\Desktop\my_datasets\        <--- GIVE THIS ROOT FOLDER!
+
+    ├── size_10\
+
+    │   ├── instances.csv
+
+    │   └── items.csv
+
+    ├── size_50\
+
+    │   ├── instances.csv
+
+    │   └── items.csv
+
+    └── size_100\
+
+        ├── instances.csv
+
+        └── items.csv
+
+
+
+=> What path do you give?
+
+   C:\Users\You\Desktop\my_datasets
+
+
+
+* Note on how the 3 codes scan subfolders:
+
+  - dp_knapsack.cpp & knapsack_exhaustive: Scan RECURSIVELY (any depth).
+
+  - knapsack_frac.cpp: Scans the root folder AND 1 level of subfolders.
+
+  So Case B works perfectly for ALL 3 programs!
+
+
+
+------------------------------------------------------------------------
+   
+                  3. WHERE DO THE OUTPUT FILES GO?
+
+------------------------------------------------------------------------
+
+they all save the results in the Result folder into their respective
+
+own folder and running the code a second time will crush old data so 
+
+just in case we created Result_V2 with our own results in case you
+
+crush them by mistake 
+
+
+
+========================================================================
